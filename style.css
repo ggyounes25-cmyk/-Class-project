@@ -1,0 +1,67 @@
+/* إعدادات عامة */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Garamond', serif; line-height: 1.7; color: #333; scroll-behavior: smooth; }
+
+/* 1. تصميم الجزء العلوي (Hero Section) بصورة كبيرة */
+.hero-section {
+    height: 100vh;
+    background: url('https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=1280') no-repeat center center/cover;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-content { text-align: center; color: white; z-index: 2; padding: 20px; }
+.hero-content h1 { font-size: 4rem; text-transform: uppercase; letter-spacing: 4px; border-bottom: 5px solid #d4a373; margin-bottom: 20px; }
+.hero-content p { font-size: 1.5rem; font-style: italic; margin-bottom: 25px; }
+.student-info { font-size: 1.3rem; background: #1b5e20; padding: 10px 30px; border-radius: 50px; display: inline-block; }
+.student-info span { font-weight: bold; color: #d4a373; }
+
+/* شريط التنقل */
+nav { background: #fff; padding: 20px 10%; border-bottom: 3px solid #d4a373; text-align: center; }
+.logo { font-weight: bold; color: #1b5e20; font-size: 1.5rem; }
+
+/* الحاوية */
+.container { max-width: 1200px; margin: auto; padding: 0 20px; }
+
+/* قسم الفواكه */
+#fruits-section { background-color: #fff4f2; padding: 80px 0; border-top: 10px solid #d32f2f; }
+#fruits-section .main-title { color: #b71c1c; font-size: 2.5rem; text-align: center; margin-bottom: 50px; }
+
+/* قسم الخضروات */
+#vegetables-section { background-color: #f1f8e9; padding: 80px 0; border-top: 10px solid #2e7d32; }
+#vegetables-section .main-title { color: #1b5e20; font-size: 2.5rem; text-align: center; margin-bottom: 50px; }
+
+/* تنسيق المحتوى البحثي */
+.research-item { display: flex; gap: 40px; align-items: center; margin-bottom: 60px; }
+.research-item.reverse { flex-direction: row-reverse; }
+.text-content { flex: 1; font-size: 1.2rem; text-align: justify; }
+.research-item img { width: 500px; height: 350px; object-fit: cover; border-radius: 15px; box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+
+/* شبكة الكروت */
+.research-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+.info-card { background: white; padding: 25px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+.info-card img { width: 100%; height: 250px; object-fit: cover; border-radius: 10px; margin-bottom: 20px; }
+.info-card h4 { color: #444; font-size: 1.5rem; margin-bottom: 15px; }
+
+footer { background: #263238; color: white; text-align: center; padding: 40px; }
+
+/* --- تعديلات الهاتف --- */
+@media (max-width: 768px) {
+    .hero-content h1 { font-size: 2.2rem; }
+    .hero-content p { font-size: 1.1rem; }
+    .research-item, .research-item.reverse { flex-direction: column; text-align: center; }
+    .research-item img { width: 100%; height: auto; }
+    .research-grid { grid-template-columns: 1fr; }
+    .research-section { padding: 40px 10px; }
+}
